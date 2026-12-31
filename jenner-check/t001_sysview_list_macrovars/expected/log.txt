@@ -1,0 +1,37 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          *Customized the list of SYS Views of interest.  ALL CAPS for view names.;
+4          DATA sysviewlist;
+5          format view_name $varying50.;
+6          input view_name $;
+7          /* example list of view names */
+8          cards;
+12         ;
+13         RUN;
+
+NOTE: The data set WORK.SYSVIEWLIST has 3 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+14
+15         *Auto-generate macro variables used to loop the listing.;
+16         DATA _null_;
+17          set sysviewlist end=eof;
+18          call symputx("vname"||cats(put(_N_,3.)), view_name);
+19          if eof then call symputx("nviews",_N_);
+20         RUN;
+
+NOTE: There were 3 observations read from the data set WORK.SYSVIEWLIST.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+21
+22         %put NVIEWS=&nviews;
+NVIEWS=3
+23         %put VNAME1=&vname1 VNAME2=&vname2 VNAME3=&vname3;
+VNAME1=USER_ROLE_PRIVS VNAME2=ALL_CONS_COLUMNS VNAME3=ALL_IND_EXPRESSIONS

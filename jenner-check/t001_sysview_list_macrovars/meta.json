@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sysview_list_macrovars",
+  "source_file": "1_Code_SysAllViews3Fam.sas",
+  "source_blob_sha": "d8d45b7671d4650c5ffcf06260a2ba8d9907fb5a",
+  "source_commit": "ac012bda89e18ca5d6d862ca02afc0162e180bec",
+  "notes": "PART 2 list DATA step and symputx loop-variable step, verbatim; two %put lines added to show the generated macro variables; Oracle pass-through steps not included"
+}
