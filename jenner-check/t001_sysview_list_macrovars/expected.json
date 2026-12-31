@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-31T09:37:00.022758Z",
+  "_captured_run_id": "r_0534ff2280ac4a53ad2da9ed20ae3df8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NVIEWS=3",
+    "VNAME1=USER_ROLE_PRIVS VNAME2=ALL_CONS_COLUMNS VNAME3=ALL_IND_EXPRESSIONS",
+    "The data set WORK.SYSVIEWLIST has 3 observations and 1 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
